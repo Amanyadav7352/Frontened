@@ -13,7 +13,8 @@ const Reservation = () => {
   const [time, setTime] = useState("");
   const [phone, setPhone] = useState(0);
   const navigate = useNavigate();
-  const API_URL ="http://localhost:3000/reservation/send";
+  const BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:3000";
+  const API_URL = `${BASE_URL}/reservation/send`;
   const handleReservation = async (e) => {
     e.preventDefault();
     try {
