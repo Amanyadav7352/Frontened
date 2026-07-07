@@ -13,12 +13,14 @@ const Reservation = () => {
   const [time, setTime] = useState("");
   const [phone, setPhone] = useState(0);
   const navigate = useNavigate();
-
+  const API_URL =
+    "https://vercel-backened-1.vercel.app/reservation/send" ||
+    "http://localhost:3000/reservation/send";
   const handleReservation = async (e) => {
     e.preventDefault();
     try {
       const { data } = await axios.post(
-        "http://localhost:3000/reservation/send",
+        API_URL,
         { firstName, lastName, email, phone, time, date },
         {
           headers: {
