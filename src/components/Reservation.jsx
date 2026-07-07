@@ -13,9 +13,7 @@ const Reservation = () => {
   const [time, setTime] = useState("");
   const [phone, setPhone] = useState(0);
   const navigate = useNavigate();
-  const API_URL =
-    "https://vercel-backened-1.vercel.app/reservation/send" ||
-    "http://localhost:3000/reservation/send";
+  const API_URL ="http://localhost:3000/reservation/send";
   const handleReservation = async (e) => {
     e.preventDefault();
     try {
